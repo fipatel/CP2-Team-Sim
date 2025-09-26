@@ -4,3 +4,11 @@ function mount(text) {
   el.innerText = text;
 }
 mount('Base app running');
+// Link to login page
+function showLoginLink(){
+  const a = document.createElement('a');
+  a.href = 'auth.html';
+  a.innerText = 'Go to Login';
+  document.body.appendChild(a);
+}
+showLoginLink();
